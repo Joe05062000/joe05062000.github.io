@@ -124,7 +124,7 @@ footer{padding:22px max(5vw,16px);font-size:14px;color:var(--soft)}
   <div class="in facts">
     <div><b>Emirates + Hudson Crossing</b><span>Corporate and commercial strategy</span></div>
     <div><b>MS Business Analytics</b><span>George Washington University, Dec 2025</span></div>
-    <div><b>8 independent apps</b><span>Aviation, hospitality, transit and loyalty</span></div>
+    <div><b>9 independent apps</b><span>Aviation, hospitality, transit and loyalty</span></div>
     <div><b>English and French</b><span>Fully bilingual</span></div>
   </div>
 </section>
@@ -186,6 +186,10 @@ const CONTACT={email:"Josephraziel123@gmail.com",phone:"+1 (202) 400-7413",linke
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 
 const projects=[
+ {big:1,kind:"Aviation · Operations strategy · Analytics",name:"AeroPulse AI",
+  desc:"An airline operational strategy advisor that analyzes historical U.S. domestic flight records to find recurring reliability gaps across American, Delta, United and Southwest, and show what an operations team could investigate next.",
+  points:["Historical reliability and delay benchmarking","Airport, route and departure-window comparisons","Evidence-based investigation priorities","Strategy Copilot with clear data limitations"],
+  tags:["Python","FastAPI","React"],links:[["https://aeropulse-ai.pages.dev/","Live app"]]},
  {big:1,kind:"Hospitality tech · Corporate strategy · AI",name:"HospitIQ",
   desc:"An AI-powered corporate strategy platform for hospitality technology companies. It brings market intelligence, growth options and financial scenarios into one place, with an AI advisor that helps turn the analysis into executive decisions.",
   points:["Market intelligence and competitive benchmarking","Product growth and cross-selling opportunities","Financial scenario simulation","AI strategic advisor for executive decision support"],
